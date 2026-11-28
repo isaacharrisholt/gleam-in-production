@@ -11,6 +11,7 @@ and are willing to talk about it!
 
 - [ArcStone](https://www.arcstone.com/) - Digital agency specialising in WordPress websites, digital marketing, storytelling, support and hosting
 - [CroCoder](https://www.crocoder.dev/) - Web development consultancy delivering scalable solutions that drive real business impact
+- [Fluxer](https://fluxer.com/) ([How they're using Gleam](https://fluxer.com/blog/fluxer-is-now-hosted-in-the-eu#gateway)) - Fluxer is a free and open source chat app for friends and communities, with voice and video calls and screen sharing.
 - [Fostrom](https://fostrom.io/) - IoT cloud platform built for developers
 - [Goaty Football](https://goatyfootball.com/) - A football matchmaking application for neighbourhood games
 - [HayHay](https://www.hayhayapp.se/) - AI horsecare assistant
